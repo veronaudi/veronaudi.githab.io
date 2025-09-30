@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Марго Аникина</title>
+    <link rel="stylesheet" href="siteee.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header-block">
+            <img src="header1.jpg" alt="Шапка профиля" class="header-photo">
+            <img src="ava.jpg" alt="Аватарка" class="overlay-photo">
+        </div>
+        <div class="profile">
+            <div class="info">
+                <h2>Margo Anikina</h2>
+                <p>30.02.2003</p>
+                <p><strong>О себе:</strong> intp:enfp eng/rus ok! Russia Vladivostok</p>
+                <div class="counter-container">
+                    <button id="SubButton" class="like-btn">
+                        <span class="heart-icon">♥</span> Подписаться
+                    </button>
+                    <span id="c" class="c">199993</span>
+                </div>
+            </div>
+        </div>
+        <div class="music">
+            <div class="musicname">
+                <p>Сейчас слушает: <img src="startplay.png" alt="значек плэй" class="nameicon"> Sailor Moon Crystal – Moonlight Densetsu (japanese ver.)(slowed)</p>
+            </div>
+        </div>
+
+        <div class="about">
+            <h3>Посты</h3>
+            <div class="about-columns">
+                <div class="column">
+                    <div class="photo-text-block">
+                        <img src="china2.jpg" alt="Фото лп">
+                        <span>Whassup Beijing  </span>
+                    </div>
+                    <div class="photo-text-block">
+                        <img src="nya.jpg" alt="Фото">
+                        <span>medieval npc fit check</span>
+                    </div>
+                    <div class="photo-text-block">
+                        <img src="lp.jpg" alt="Фото лп">
+                        <span>love my bff</span>
+                    </div>
+                    <div class="photo-text-block">
+                        <img src="Chucha.jpg" alt="Фото 1">
+                        <span>это Чуча<3</span>
+                    </div>
+                    <div class="photo-text-block">
+                        <img src="roblox.jpg" alt="Фото 2">
+                        <span>3 лайка и удаляю roblox</span>
+                    </div>
+                    <div class="photo-text-block">
+                        <img src="bai.jpg" alt="Фото лп">
+                        <span><3</span>
+                    </div>
+                </div>
+                <div class="column">
+                    <div class="post-item">
+                        <p class="post-text"> дорогие подписчики, прилетела с Китая, ждите контент!</p>
+                        <p class="post-time">1 день назад</p>
+                    </div>
+                    <div class="post-item">
+                        <p class="post-text"> Чуча выздоровела!! Ушки больше не болят^..^ </p>
+                        <p class="post-time">3 дня назад</p>
+                    </div>
+                    <div class="post-item">
+                        <p class="post-text"> У меня гиперфиксация на лепешку с яйцом и какао. Уже 2 месяца у меня на завтрак только эта лепешка и кружка какао. Других вариаций нет.</p>
+                        <p class="post-time">25.09.2025</p>
+                    </div>
+                    <div class="post-item">
+                        <p class="post-text"> 7 лет не ходила к зубному, думала у меня уже и зубов нет. По-итогу ток 1 дальний зуб сверлили amazing</p>
+                        <p class="post-time">10.09.2025</p>
+                    </div>
+                    <div class="post-item">
+                        <p class="post-text"> У Чучи что-то болит, она все время лежит. Привели к ветеринару, сказали что это ушки</p>
+                        <p class="post-time">03.09.2025</p>
+                    </div>
+                    <div class="post-item">
+                        <p class="post-text"> Скучаю по временам, когда я училась по-обмену в Японии</p>
+                        <p class="post-time">28.08.2025</p>
+                    </div>
+                    <div class="post-item">
+                        <p class="post-text"> Я удалила геншин!!</p>
+                        <p class="post-time">27.08.2025</p>
+                    </div>
+                    <div class="post-item">
+                        <p class="post-text"> купила новые кроссы, в своих любимых я набегала до дырки в подошве #спорт #дыркаLMAO</p>
+                        <p class="post-time">24.08.2025</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <img src="kitik.gif" alt="Милый кот" class="fixed-cat">
+    
+    <script>
+        document.addEventListener('DOMContentLoaded', function(){
+            const SubButton=document.getElementById('SubButton');
+            const c=document.getElementById('c');
+            
+            SubButton.addEventListener('click', function(){
+                let count=parseInt(c.textContent);
+                c.textContent=count + 1;
+                
+                // анимация нажатия
+                SubButton.classList.add('clicked');
+                setTimeout(()=>{
+                    SubButton.classList.remove('clicked');
+                }, 300);
+            });
+        });
+    </script>
+</body>
+</html>
